@@ -1,0 +1,2 @@
+- [DSH evaluation setup](dsh-evaluation-setup.md) — goal, Gemma endpoint, container stack layout under /data/tarakesh/deepseek-harness
+- [Gemma behavior in dsh](dsh-gemma-behavior.md) — unclosed goals, snippet-only research answers

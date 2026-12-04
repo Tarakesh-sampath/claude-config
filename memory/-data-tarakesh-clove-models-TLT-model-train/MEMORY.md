@@ -1,0 +1,5 @@
+- [No code edits during a live run](no-code-edits-during-live-run.md) — check pgrep train.py and ask before editing TLT code
+- [Stage-1 shared-space plan](tlt-stage1-shared-space-plan.md) — agreed stage-1 design, terms (input row, held-out clean patches), TLT_stage1 workspace
+- [v1.1 plan](tlt-v1-1-plan.md) — CLOSED 28 Nov: alignment cos 0.12->0.43, no 1-pass gain; branch v1.1 pushed, folder removed, files on NAS
+- [Resumable milestone checkpoints](resumable-milestone-checkpoints.md) — keep full checkpoints at intervals for branching/resuming; v1 copier every 3k steps
+- [Next TLT experiments](tlt-next-experiments.md) — exp1 TLT_10b baseline, exp2 joint TLT+CALM, exp3 staged noisy codec then frozen + NTP/CALM on LLM; open points

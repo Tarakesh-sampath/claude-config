@@ -1,0 +1,2 @@
+- [Hackathon PS project](hackathon-ps-project.md) — goals, constraints, hidden-eval pattern, repo
+- [Confirm before editing PS docs](confirm-before-editing-ps-docs.md) — go PS by PS, confirm before .md/.docx edits

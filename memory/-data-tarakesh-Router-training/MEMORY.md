@@ -1,0 +1,14 @@
+- [Doc-QA split frozen](doc-qa-split-frozen.md) — hard/prime/domain ids + domain chunk groups in Documents/Sections/split, read-only
+- [Old version archived](old-version-archive.md) — previous round + kept ckpts/export moved under old_version/
+- [Document names are final](document-names-final.md) — first two Gemma passes are applied; the web-search pass is deliberately not merged
+- [Stage pipeline](stage-pipeline.md) — indexer + stage-1 variants done (hybrid chosen), ntp loss_scale 0.1 smoke, grad-spike origin (layers 7-8 attention backward)
+- [Benchmarks are run by someone else](benchmarks-run-by-someone-else.md) — never start BenchBench runs; only export + serve and hand over endpoint
+- [AFT_1 naming](aft-1-naming.md) — user calls the stage_2_v3 run AFT_1; files keep stage_2_v3 names
+- [AFT_1 serving](aft1-serving.md) — service aft1 port 11523; bf16 weights, no torch compile (NaN decode)
+- [Paper timeline scope](paper-timeline-scope.md) — paper timeline starts 2026-09-30 (DFT); earlier work is reference only
+- [AFT next runs](aft-next-runs.md) — AFT_2 / AFT_3 / OPD plan in docs/aft_next_runs.md; open points need user answers
+- [Router KL stage](router-kl-stage-layerwise.md) — conditional: layer-wise KL fit of no-bias router, only if bias vs no-bias benchmark shows a gap; QAT runs come first
+- [Domain-only run plan](domain-only-run-plan.md) — next run after QAT stage 2: domain data only + a stabiliser; note in docs/aft_next_runs.md
+- [NTP uses the chat template](ntp-format-it-model.md) — user rule: NTP always in the model's own chat template if available (raw BOS+text CE 7.75 vs 2.03)
+- [Method test on Gemma-3-4B](method-test-gemma3-4b.md) — 6 loss arms on gemma-3-4b-it before Gemma 4; FP8 QAT is standard for all runs
+- [GPU Xid 8 lock-up](gpu-xid8-lockup.md) — AFT-3 crash was a driver RC watchdog GPU lock (7 s), not our kernels; queues use 15M ckpts + auto-resume

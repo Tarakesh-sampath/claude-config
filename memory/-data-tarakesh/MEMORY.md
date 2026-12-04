@@ -1,0 +1,2 @@
+- [Docs as .md, not artifact](docs-as-md-not-artifact.md) — documentation = local .md (+ .docx with a deck); no Artifact/Claude Docs unless asked
+- [Presentation prefs](slides-points-not-tables.md) — load the `presentation` skill for any ppt: deck (8–9 slides, key points) + Word doc (details)

@@ -1,0 +1,3 @@
+- [SpiNNaker2 board access](spinnaker-board-access.md) — board only via SpiNNcloud Jupyter (frame_1_3b); user runs notebooks I prepare
+- [Phase 1 hardware results](s2llm-phase1-results.md) — measured MLA/DRAM limits on one chip, 148-PE DRAM hang
+- [mmBERT board work](mmbert-board-work.md) — design, W8A8 vs split finding, what is untested, next optimization

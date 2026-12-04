@@ -1,0 +1,3 @@
+- [No GKG for entity keys](no-gkg-entity-keys.md) — news keys come from our own text extraction + maintained list
+- [OSINT shared-items trial](osint-shared-items-trial.md) — social->news methods adopted, registry v0, open cross-day link problem
+- [Label gold plan](label-gold-plan.md) — 20k sample, Gemma verify, fan-out review, Laya path cascade

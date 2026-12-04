@@ -1,0 +1,2 @@
+- [Build what is asked](build-what-is-asked.md) — SARA: follow his design, papers are ideas only, suggest only when asked
+- [SARA naming](sara-naming.md) — encoder / middle / decoder boundaries in SARA stage 1

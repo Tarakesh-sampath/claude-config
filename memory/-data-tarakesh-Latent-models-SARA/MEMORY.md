@@ -1,0 +1,1 @@
+- [Targeted tests](targeted-tests.md) — run only tests of changed components; no redundant individual tests

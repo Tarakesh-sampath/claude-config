@@ -1,0 +1,3 @@
+- [Patch codec throwaway parts](patch-codec-throwaway-parts.md) — bottleneck only blocks trivial decoder reconstruction; it + predictor are discarded after training
+- [Front-end rework on new dataset](frontend-rework-on-new-dataset.md) — version D: no entropy model, deterministic word patches, max_patch_len 16
+- [Codec D design](codec-d-design.md) — user's settled D architecture (768 table, 2-channel → 1536 pool, 1B middle) + open questions

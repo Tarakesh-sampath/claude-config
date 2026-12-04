@@ -1,0 +1,3 @@
+- [News DB access](news-db-access.md) — .env creds, read-only psql wrapper, large-table cautions
+- [Harness design preference](harness-design-preference.md) — minimal yukta agent loop with tools; Claude critiques; no critic agent
+- [Event linking plan](event-linking-plan.md) — user decisions for same-day grouping and cross-day linking (no GDELT IDs, learned scorer, top-2 by directness)

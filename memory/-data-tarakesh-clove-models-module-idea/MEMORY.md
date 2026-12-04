@@ -1,0 +1,2 @@
+- [clove writable paths](clove-writable-paths.md) — HARD RULE: write only in clove-dev, clove_train, module_idea; everything else read-only
+- [clove import convention](clove-import-convention.md) — operation-naming package owns its symbols: `from clove.nn.norm import RMSNorm`, `from clove.embed import PatchEmbed`
